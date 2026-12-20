@@ -1,80 +1,138 @@
-# 安装 SPEED 0.6.1
+# 安装和更新 SPEED 0.6.2
 
-[返回游戏主页](README.md)　·　[查看发布页](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/tag/v0.6.1)　·　[文件校验值](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/SHA256SUMS.txt)
+[返回主页](README.md)　·　[下载页](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/tag/v0.6.2)　·　[模式和操作](MODES.md)　·　[校验清单](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/SHA256SUMS.txt)
 
-[Windows 更新](#patch)　·　[Windows 新装和修复](#windows)　·　[Mac](#mac)　·　[联机](#lan)　·　[常见问题](#help)
+[Windows 更新](#patch)　·　[Windows 新装和修复](#windows)　·　[Mac 更新](#macpatch)　·　[Mac 新装](#mac)　·　[自动更新](#auto)　·　[存档](#saves)　·　[校验](#verify)　·　[联机](#lan)　·　[常见问题](#help)
+
+> **已装旧版先保留游戏，退出后再更新。** 第一版和第二版各有一条直达 0.6.2 的路径，选一条即可。0.5.1 和 0.6.1 还没有内置更新功能，这次需要手动安装一次。以后打开 0.6.2 就会自动检查。
+
+## 先确认自己用哪一版
+
+| 当前情况 | 跳到这里 | 本次下载 |
+| --- | --- | ---: |
+| Windows 第一版 0.5.1 已安装 | [安装器和两卷 Update](#patch) | 2.56 GB |
+| Windows 第二版 0.6.1 已安装 | [安装器和一卷 From061](#patch) | 170.5 MB |
+| Windows 首次安装、修复、安装过其他版本或缺少原文件 | [安装器和四个分卷](#windows) | 5.49 GB |
+| Mac 第二版 0.6.1 的 Speed.app 仍在 | [Mac 更新助手](#macpatch) | 2.75 MB |
+| Mac 首次安装、重装或没有原应用 | [完整应用](#mac) | 2.00 GB |
+
+Windows 可在“设置 → 应用 → 已安装的应用”里查找 SPEED，也可以右键安装目录内的 `Game\Speed.exe`，打开“属性 → 详细信息”查看产品版本。Mac 在访达选中 `Speed.app`，按 ⌘I 查看版本。第一版只发布过 Windows 版。
+
+只有旧安装包、尚未安装的 Windows 玩家可以直接下完整版。如果手头已经有完整旧安装包，也可以先正常安装旧版，再运行对应补丁。只把旧压缩包放在补丁旁边无法提供补丁需要的原文件。
 
 <a id="files"></a>
 ## Windows 文件清单
 
-Windows 10 或 11，64 位，显卡需要支持 DirectX 12 和 Shader Model 6。请先退出游戏，包括窗口模式。建议新建一个空的下载文件夹，存放本次安装文件。
+使用 64 位 Windows 10 或 11，显卡需支持 DirectX 12 和 Shader Model 6。先在“下载”里新建一个空文件夹，同一列所有带 ✓ 的文件都放到这里。安装位置需额外留出约 6 GB，建议至少 7 GB。如果下载和安装在同一个盘，先把下载大小也加进去。
 
-| 文件，点击下载 | 完整 0.5.1 用户 | 新装或修复 |
-| --- | :---: | :---: |
-| [Speed_0.6.1_Win64_Setup.exe](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/Speed_0.6.1_Win64_Setup.exe) | ✓ | ✓ |
-| [Speed_0.6.1_Win64_Update.001](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/Speed_0.6.1_Win64_Update.001) | ✓ | ✓ |
-| [Speed_0.6.1_Win64_Update.002](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/Speed_0.6.1_Win64_Update.002) | ✓ | ✓ |
-| [Speed_0.6.1_Win64_Base.001](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/Speed_0.6.1_Win64_Base.001) | | ✓ |
-| [Speed_0.6.1_Win64_Base.002](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/Speed_0.6.1_Win64_Base.002) | | ✓ |
-| 总计 | 2.38 GiB | 5.11 GiB |
+| 点击文件名下载 | 从第一版 0.5.1 | 从第二版 0.6.1 | 全新安装或修复 |
+| --- | :---: | :---: | :---: |
+| [Speed_0.6.2_Win64_Setup.exe](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/Speed_0.6.2_Win64_Setup.exe) | ✓ | ✓ | ✓ |
+| [Speed_0.6.2_Win64_From061.001](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/Speed_0.6.2_Win64_From061.001) | | ✓ | |
+| [Speed_0.6.2_Win64_Update.001](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/Speed_0.6.2_Win64_Update.001) | ✓ | | ✓ |
+| [Speed_0.6.2_Win64_Update.002](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/Speed_0.6.2_Win64_Update.002) | ✓ | | ✓ |
+| [Speed_0.6.2_Win64_Base.001](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/Speed_0.6.2_Win64_Base.001) | | | ✓ |
+| [Speed_0.6.2_Win64_Base.002](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/Speed_0.6.2_Win64_Base.002) | | | ✓ |
+| 共计 | 3 个 | 2 个 | 5 个 |
 
-**把所需文件放在一起，保留原名，直接运行安装器。** 安装器自己读取分卷。无需解压、拼接或安装 7-Zip。浏览器若在文件名后加了 `(1)`，请核对下载是否完整再恢复原名。
+保留完整文件名，**双击 Setup.exe 结尾的文件**。安装器会读取同目录的分卷。无需手动解压、合并分卷或安装 7-Zip。浏览器若加了 `(1)`，请先核对文件大小和[校验值](#verify)，再恢复原名。
 
 <a id="patch"></a>
-## 已经安装 0.5.1，如何更新
+### Windows 旧版直升
 
-1. 保留旧游戏。使用原来安装时的 Windows 账户。只有旧版下载包、已卸载、从其他版本升级或希望整包修复，请按下方完整安装流程操作。
-2. 下载[表格](#files)前三项，安装器和两卷 Update。用同一发布页的清单[核对文件](#verify)。
-3. 双击 `Speed_0.6.1_Win64_Setup.exe`。识别到完整旧版后，窗口会显示“差分更新”。核对最终路径和剩余空间，选择“更新游戏”。
-4. 如需换盘，点“更改位置”，选择目标文件夹。例如选择 `D:\Games`，游戏放在 `D:\Games\Speed`。确认“安装并迁移”后，安装器会先验证新位置的文件，再移除原位置的游戏文件。
-5. 完成后从开始菜单或桌面启动 SPEED。旧版个人记录会保留，第二版使用独立的 Stage06 档案。进入主页，能看到赛道导览和车辆乱斗等新内容。
+1. 退出游戏和其他安装窗口，登录当初安装时使用的 Windows 账户。先看[存档位置](#saves)，需要备份时复制整个 Saved 文件夹。请保留原安装目录。
+2. 按[清单](#files)选一列。**第一版**选 Setup.exe、Update.001、Update.002。**第二版**选 Setup.exe、From061.001。不要混用旧发布页的文件。
+3. [核对下载文件](#verify)后双击 `Speed_0.6.2_Win64_Setup.exe`。窗口应显示“差分更新”。核对原安装位置、剩余空间，点“更新游戏”。
+4. 等待文件复核、写入和更新完成。若要换盘，点“更改位置”，选择新的空目录。选择 `D:\Games` 后会安装至 `D:\Games\Speed`，核对新旧位置再点“安装并迁移”。
+5. 选择“启动 SPEED”。打开设置，检查原有转向灵敏度、按键和车漆，进入“手柄和按键”确认能看到“手柄按键”。更新测试中，两版都可直接到 0.6.2。
 
-如果提示没有可复用的安装，保留前三个文件，再补两卷 Base 即可。旧版游戏文件有修改或不完整时也请使用五个文件。
+如果提示补丁不匹配，先检查版本和账户。仍未识别时，新建空目录，使用完整版那一列的五个文件。第一版玩家可沿用已下载的本版 Update 两卷，第二版的 From061 不能代替 Update。
 
 <a id="windows"></a>
-## Windows 首次安装、修复与换盘
+### Windows 首次安装、修复与换盘
 
-1. 下载[表格](#files)全部五个文件，放在同一文件夹。[核对 SHA-256](#verify) 后双击安装器。
-2. 直接安装到当前账户的默认位置，或点“更改位置”选 D、E、F 等本地盘。建议选择空的游戏目录，避免系统和程序目录。窗口会列出最终路径、可用空间和所需空间，下载文件另占空间。
-3. 选“安装游戏”。修复同一版本请选择“修复游戏”。如要迁移，确认原位置和新位置后选择“安装并迁移”。修复也需要容纳一套临时游戏文件。
-4. 完成后点击“启动 SPEED”。首次加载会校验文件并准备赛道资源。全屏显示异常时，在开始菜单选择“SPEED · 窗口模式”。
-5. 在游戏主页选择练习。推荐先保留新手模式，选澜湾港、晴天，按住 W 或右扳机。方向辅助和制动辅助会帮你熟悉赛道。Esc 暂停，选择设置即可调转向。
-6. 卸载时使用 Windows 设置中的“应用”。个人数据保留在 `%LOCALAPPDATA%\HMH\Speed\Saved\Stage06`。安装到其他盘也能沿用同一账户的设置。
+1. 下载[完整安装列](#files)的 Setup.exe、Update 两卷、Base 两卷。将五个文件放在一起并[核对校验值](#verify)。
+2. 双击安装器。可用默认位置，或点“更改位置”选其他可写入的本地盘。确认窗口中的最终路径和所需空间。
+3. 点“安装游戏”。游戏损坏时在原目录点“修复游戏”。已安装并希望换盘时选择“安装并迁移”。修复和更新都要先存放一套新文件。
+4. 安装完成后点“启动 SPEED”。以后从开始菜单或桌面启动。全屏显示异常可选开始菜单中的“SPEED · 窗口模式”。
+5. 第一次推荐在主页选练习，选择澜湾港、干地、新手、全自动。按住 W 或右扳机出发，按 Esc 暂停。想换手柄按键可看[图文操作](MODES.md#pad)。
+6. 卸载请用 Windows 设置中的“应用”。正常存放在用户目录的设置和记录会保留。
+
+<a id="macpatch"></a>
+## Mac 第二版更新
+
+适用于保留了原版 0.6.1 `Speed.app` 的 Intel 和 Apple 芯片用户。完整更新需要在原应用旁边写入一个新应用，请留出至少 4 GB 空间。如果应用在只读磁盘映像中，先把它复制到可写的本地文件夹。
+
+1. 完全退出 SPEED。先查看[签名和测试范围](#macnotice)，下载 [Speed_0.6.2_macOS_From061.zip](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/Speed_0.6.2_macOS_From061.zip)（2.75 MB）。
+2. [核对校验值](#verify)，在 Mac 访达双击解压，打开 **Speed Update.app**。选择“选择旧版”，再选原来的 **Speed.app**。不要选择更新助手本身。
+3. 等待完成提示。助手会校验原应用，用五个更新文件和原有资源重建新版，复核完整应用后在原位置替换。旧版将留在旁边的 `Speed 0.6.1 Backup.app`。已有同名备份时请先移到别处。
+4. 在访达选中原位置的 `Speed.app`，按 ⌘I 确认版本号为 0.6.2，再打开游戏。检查车漆和设置。若补丁校验失败请保留旧应用，改用下方完整包。
 
 <a id="mac"></a>
-## Mac 完整版 · Intel 与 Apple 芯片测试版
+## Mac 完整安装和覆盖升级
 
-面向 macOS 12 及以上并支持 Metal 的 Mac。Intel 和 Apple 芯片使用同一份原生双架构程序。Mac 端采用 SDL 3 与 Metal，使用共用的游戏模拟和资源，菜单与光影表现和 Windows 有差别。
+适用于 macOS 12 及以上并支持 Metal 的 Mac。Intel 与 Apple 芯片共用一个双架构 ZIP。建议解压前预留至少 7 GB 可用空间。
 
-1. 下载 [Speed_0.6.1_macOS_Universal.zip](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/Speed_0.6.1_macOS_Universal.zip)（1.86 GiB），只需要这一个游戏文件。建议保留原 ZIP 供校验。
-2. [核对 SHA-256](#verify) 后用访达双击解压。请在 Mac 上解压，以保留可执行权限和框架链接。
-3. 将解压出的整个 `Speed.app` 拖到“应用程序”或其他可写入的本地文件夹。保留旁边的“开始游戏.txt”供查阅。
-4. 打开 Speed.app。主页选择“自由练习”，方向键调整，回车确认，Esc 返回。首次进入赛道需要准备着色器。如遇卡顿可在驾驶设置里选择“流畅”。
-5. 驾驶设置与车漆位于 `~/Library/Application Support/Speed/WorldSeries`。访达按 ⇧⌘G 可以前往该文件夹。
+1. 下载 [Speed_0.6.2_macOS_Universal.zip](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/Speed_0.6.2_macOS_Universal.zip)（2.00 GB），仅需这一个文件。检查[校验值](#verify)。
+2. 在 Mac 访达双击 ZIP 解压，保留可执行权限和框架链接。若浏览器已自动解压，先确认下载来源和文件完整。
+3. 将整个 **Speed.app** 拖入“应用程序”或自己可写入的本地文件夹。覆盖升级前先退出旧游戏，将旧应用移到备份目录。保留旁边的“开始游戏.txt”供查阅。
+4. 打开 Speed.app。主页选自由练习，方向键选择、回车确认、Esc 返回。首次进入赛道会准备图形资源。如遇卡顿可在驾驶设置把画质调到“流畅”。
+5. 启动后核对个人设置。两版共用同一用户目录。若想恢复旧应用，请退出游戏后从备份位置取回，保留用户资源库中的设置。
 
-**签名和测试范围**　本版本使用本地临时签名，尚无 Apple 开发者 ID 签名与公证。已检查两个架构、签名覆盖、ZIP 内容和权限，未在真实 Mac 上完成启动与驾驶测试。如果系统阻止打开，请保留安全设置，参考 [Apple 官方说明](https://support.apple.com/zh-cn/102445)。若提示已损坏或存在风险，请停止运行并核对来源和校验值。
+<a id="macnotice"></a>
+**Mac 签名和测试范围**　游戏与更新助手均为测试版，使用临时签名，没有 Apple Developer ID 签名和公证。已核对双架构、程序签名覆盖、文件内容、权限和框架链接，并使用旧版应用文件重建新版。尚未在 Mac 真机验证启动、系统授权、替换及 Metal 渲染。若系统拦截，请保留安全设置并参阅 [Apple 官方说明](https://support.apple.com/zh-cn/102445)。若系统提示损坏或风险，请停止运行并核对来源及校验值。
+
+<a id="auto"></a>
+## 以后怎么更新
+
+从 0.6.2 起，正常启动时就能发现新版，不用再来网页查版本、找分卷、判断补丁能不能用。无需登录 GitHub、手动打开 `update.json` 或安装后台服务。
+
+### 为什么能自动发现新版
+
+开发者把新版游戏文件、对应补丁和一份签名清单放到同一个 GitHub Release，并将它设为最新正式版。游戏每次都访问同一个[最新清单地址](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/latest/download/update.json)，GitHub 会将访问指向当时的最新正式版。草稿和普通网页修改不会触发更新。
+
+游戏先用内置公钥验证清单签名，再在本机比较版本号。版本相同或更旧时直接进入游戏。版本更新时，游戏根据系统和当前版本选择文件，列出这次的改动和总下载大小。检查只需读取一份小清单，不需要上传个人记录。下载前验证的是清单来源，下载后还要核对每份文件的内容是否和清单一致。
+
+### 弹窗出现后怎么选
+
+1. 有新版时，弹窗显示当前版本、目标版本、更新内容和下载大小。点“现在更新”才开始下载。想先玩就点“继续游戏”。
+2. Windows 会优先选择对应版本的补丁，缺少匹配路线时选择完整包。Mac 会下载完整应用。检查和下载阶段可以取消，安装期间请等到游戏重新打开。
+3. 下载后会核验签名、文件长度和 SHA-256，再检查安装内容。**断网、超时、地址打不开或校验失败都会弹窗提示。离线不影响当前版本的单机游玩。** 点“继续游戏”即可进入原版，下次正常启动会再次检查。
+4. 如果网络恢复后仍无法更新，可按上面的手动步骤安装。原版游戏本身缺文件或被修改时，需要用完整版修复。局域网比赛仍需互通的本地网络与相同版本。
+
+<a id="saves"></a>
+## 存档和设置在哪里
+
+| 平台 | 如何找到 |
+| --- | --- |
+| Windows | 按 Win + R，粘贴 `%LOCALAPPDATA%\HMH\Speed\Saved` 并回车。先退出游戏再备份整个文件夹。 |
+| Mac | 在访达按 ⇧⌘G，粘贴 `~/Library/Application Support/Speed/WorldSeries` 并回车，备份整个文件夹。 |
+
+Windows 第一版的 `Stage05` 原件保持不变。安装时将可兼容的驾驶设置、键盘映射、计时、练习和遥测记录复制到 `Stage06`。第一版的山谷纪录归入雨线山谷、原开轮组别和对应车队。若两版都玩过，已有的同名文件优先保留第二版内容。第二版直接沿用 `Stage06`。个人文件不要放进游戏的 `Game` 目录。
+
+请使用同一系统账户，在同一赛道、组别、车队、天气和辅助档位下查看记录。回溯只保留当前比赛内的一段时间，退出比赛后不能接续未完成的比赛。
 
 <a id="verify"></a>
 ## 如何核对下载文件
 
-请使用同版本的 [SHA256SUMS.txt](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/SHA256SUMS.txt)。将文件名对应的 64 位校验值与本机结果比较，字母大小写不影响结果。发现不一致时请停止安装，重新下载对应文件。Windows 安装程序尚无 Authenticode 发行者证书，请核对发布来源。
+下载同一发布页的 [SHA256SUMS.txt](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.2/SHA256SUMS.txt)，将文件名对应的 64 位校验值和本机计算结果逐项比较，字母大小写不影响结果。不同就停止安装，重新下载对应文件。Windows 安装器没有 Authenticode 发行者证书，请核对来源。
 
-在 Windows 下载文件夹的地址栏输入 `powershell` 并按回车，运行以下命令。每个文件的完整路径和校验值会分行显示。参阅 [Microsoft 文件校验说明](https://learn.microsoft.com/zh-cn/powershell/module/microsoft.powershell.utility/get-filehash)。
+在 Windows 下载文件夹的地址栏输入 `powershell` 并回车，运行下面的命令。参阅 [Microsoft 文件校验说明](https://learn.microsoft.com/zh-cn/powershell/module/microsoft.powershell.utility/get-filehash)。
 
 ```powershell
-Get-ChildItem -File -Filter 'Speed_0.6.1_Win64_*' | Get-FileHash -Algorithm SHA256 | Format-List Path,Hash
+Get-ChildItem -File -Filter 'Speed_0.6.2_Win64_*' | Get-FileHash -Algorithm SHA256 | Format-List Path,Hash
 ```
 
-Mac 如将 ZIP 存在“下载”，在终端运行以下命令。其他位置可先键入 `shasum -a 256 `，再把 ZIP 从访达拖进终端并回车。
+在 Mac 打开终端，运行下面的命令。若文件在其他位置，可先键入 `shasum -a 256 `，把 ZIP 拖进终端并回车。
 
 ```sh
-shasum -a 256 "$HOME/Downloads/Speed_0.6.1_macOS_Universal.zip"
+shasum -a 256 "$HOME"/Downloads/Speed_0.6.2_macOS_*.zip
 ```
 
 <a id="lan"></a>
 ## 在同一个局域网一起玩
 
-1. 每个人都安装 0.6.1，连接到同一可信局域网。支持 2 至 6 位真人，电脑补齐 11 个车位。Windows 主页按 N 或右肩键，Mac 选择“局域网比赛”。
+1. 每个人都安装 0.6.2，连接到同一可信局域网。支持 2 至 6 位真人，电脑补齐 11 个车位。Windows 主页按 N 或右肩键，Mac 选择“局域网比赛”。
 2. 房主选择玩法、车型组别、赛道、天气与距离，创建房间。把游戏显示的局域网 IPv4 地址和六位房间码告诉同场朋友。
 3. 其他玩家选“加入房间”。Windows 可按 Tab 切换。填入地址并确认，再填房间码并确认。方程式只允许同一组别。车辆乱斗可用左右切换超跑，Q / E 或肩键调整配色。
 4. 选好驾驶模式后按回车就绪。所有人就绪后房主再按回车发车。Tab 可取消就绪。联机中打开菜单时比赛继续，电脑暂时代驾。
@@ -85,25 +143,15 @@ shasum -a 256 "$HOME/Downloads/Speed_0.6.1_macOS_Universal.zip"
 <a id="help"></a>
 ## 常见问题
 
-| 现象 | 处理方式 |
+| 遇到的情况 | 建议 |
 | --- | --- |
-| 找不到分卷 | 核对文件名、大小、所在目录和校验值。首次安装要五个文件。旧版 7z 分卷仅供安装 0.5.1。 |
-| 空间不足或安装目录不可用 | 选“更改位置”，换到空间充足、能写入的本地文件夹。安装器会显示最终路径。 |
-| 手柄操作重复或乱跳 | 退出额外的手柄映射程序，重新连接一个手柄。DualSense 可优先使用 USB 数据线。 |
-| 转向太快或视角颠倒 | 驾驶设置中恢复新手推荐，继续向左拖动转向滑杆。手柄设置中将上下视角设为正常。 |
-| 选错玩法 | 休闲模式下才有车辆乱斗。要体验旗号与进站，可玩积分赛或休闲常规竞速。 |
-| 搜不到房间 | 直接输入房主局域网地址与房间码，确认版本一致，排查访客网络隔离和本地网络权限。 |
-| 只下载到说明文件 | 在 [Releases](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/tag/v0.6.1) 选游戏文件。Source code 仅包含仓库页面和图片。 |
+| 文件名相同却找不到分卷 | 打开文件扩展名显示，检查后缀与浏览器自动添加的空格或 `(1)`。旧版 .7z.001 无法和本次分卷混用。 |
+| 原版已改动、选错补丁或文件校验失败 | 停止安装，保留旧游戏，核对下载清单。无法恢复原文件时改用完整安装列。 |
+| 空间足够仍写入失败 | 先关闭游戏和其他安装窗口，检查原位置和临时文件所在盘是否都有空间。选择可写入的本地目录。 |
+| 自动更新提示服务不可用 | 选择“继续游戏”，网络恢复后重启。GitHub 暂时访问不了也能离线单机。 |
+| 找不到改键或按了没反应 | 确认运行的是 0.6.2，退出其他映射软件。进入手柄按键页，先选动作并确认，再按新键。 |
+| 换挡失败 | 查看变速箱是否为手动。降挡转速过高会被保护机制拒绝，减速后重新按一次。 |
+| 转向太快或观察颠倒 | 可把转向灵敏度调到 20%，检查上下观察方向和左右手布局。 |
+| 只下载到文档 | 打开[发布页](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/tag/v0.6.2)，下载上表中的游戏文件。Source code 压缩包只有仓库页面与图片。 |
 
-[离线预览和图文驾驶指南](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/download/v0.6.1/Speed_0.6.1_Preview.zip) 可单独下载。完整解压，保留两个网页和 Media 文件夹的相对位置，再双击“实机预览”或“驾驶指南”网页。这个包不含游戏程序。
-
-<details>
-<summary>查看旧版 0.5.1 说明与原始校验值</summary>
-
-[0.5.1 发布页](https://github.com/Minghao-yes/SPEED-Valbrume-GP/releases/tag/v0.5.1) 的两卷 7z 需放在一起，用 7-Zip 从第 1 卷提取。原版安装程序共 3,116,475,789 字节，SHA-256 如下。
-
-```text
-8bf1cabe90724e9f49bbe05602314c51bae45e9abec65ba76902bdcacb9e4e17
-```
-
-</details>
+[返回主页](README.md)　·　[查看模式、手柄和练习教程](MODES.md)
